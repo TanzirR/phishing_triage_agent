@@ -1,0 +1,10 @@
+From: "IT Support" <support@company.example>
+Reply-To: helpdesk@account-check.test
+To: student@company.example
+Subject: Your password expires today
+Authentication-Results: mx.company.example; spf=fail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<p>Your password expires in 2 hours.</p>
+<p><a href="http://login.account-check.test/reset">https://portal.company.example</a></p>

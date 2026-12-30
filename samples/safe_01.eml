@@ -1,0 +1,8 @@
+From: "Library" <library@company.example>
+To: student@company.example
+Subject: Your book is due Friday
+Authentication-Results: mx.company.example; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Renew it here: https://library.company.example/renew.
