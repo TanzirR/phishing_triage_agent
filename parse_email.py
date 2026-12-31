@@ -57,12 +57,15 @@ def parse(path):
     else:
         reply_to_mismatch = False
 
+    body_part = msg.get_body(preferencelist=("plain", "html"))
+    body = body_part.get_content() if body_part else ""
     return {
         "subject": str(msg["Subject"] or ""),
         "from": str(msg["From"] or ""),
         "from_domain": domain(msg["From"]),
         "reply_to_domain": domain(msg["Reply-To"]),
         "reply_to_mismatch": reply_to_mismatch,
+        "body": body[:5000],
         "auth_results": str(msg["Authentication-Results"] or ""),
         "links": links,
         "attachments": [a.get_filename() for a in msg.iter_attachments()],
